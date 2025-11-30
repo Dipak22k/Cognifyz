@@ -1,0 +1,25 @@
+<body>
+    <div class="container">
+        <h1>🎉 Welcome, <%= user %>!</h1> 
+        <p>You have successfully registered.</p>
+        
+        <h2>Current Registered Users (<%= list.length %>)</h2>
+        <table>
+            <thead><tr><th>ID</th><th>Name</th><th>Email</th><th>Age</th><th>Time</th></tr></thead>
+            <tbody>
+                <% list.forEach(user => { %>
+                    <tr>
+                        <td><%= user.id %></td>
+                        <td><%= user.name %></td>
+                        <td><%= user.email %></td>
+                        <td><%= user.age %></td>
+                        <td><%= user.registeredAt %></td>
+                    </tr>
+                <% }) %>
+            </tbody>
+        </table>
+
+        <a href="/">Go Back to Registration</a>
+    </div>
+</body>
+</html>

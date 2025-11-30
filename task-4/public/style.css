@@ -1,0 +1,45 @@
+/* ... (All existing Task 3 styles go here) ... */
+
+/* ------------------------------------ */
+/* TASK 4: PASSWORD METER STYLES */
+/* ------------------------------------ */
+
+#strength-meter-container {
+    background-color: #e9ecef;
+    border-radius: 5px;
+    padding: 2px;
+}
+
+#strength-meter {
+    height: 10px;
+    border-radius: 3px;
+    transition: width 0.3s ease, background-color 0.3s ease;
+}
+
+.very-weak { background-color: #dc3545; } /* Red */
+.weak { background-color: #ffc107; }      /* Yellow */
+.medium { background-color: #17a2b8; }    /* Cyan/Blue */
+.strong { background-color: #28a745; }    /* Green */
+.very-strong { background-color: #007bff; } /* Blue */
+
+#strength-text {
+    display: block;
+    font-size: 0.8em;
+    text-align: right;
+    margin-top: 5px;
+}
+
+/* ------------------------------------ */
+/* TASK 4: CLIENT-SIDE ROUTING STYLES */
+/* ------------------------------------ */
+.tab-content {
+    /* Ensure only the active tab is visible, handled by JS, but set default */
+    display: none; 
+}
+.tab-content.active {
+    display: block;
+}
+.tab-link.active {
+    /* Highlight the active tab in the navbar */
+    border-bottom: 2px solid #fff; 
+}

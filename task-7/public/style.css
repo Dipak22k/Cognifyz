@@ -1,0 +1,7 @@
+/* Custom styles for the app */
+body {
+    padding-top: 50px;
+}
+.card-header {
+    font-weight: bold;
+}

@@ -1,0 +1,43 @@
+<body>
+    <h1>Task 2 Registration Form</h1>
+    <form action="/register" method="POST" onsubmit="return validateForm()">
+        
+        <input type="text" name="name" placeholder="Enter Your Name" required>
+        <input type="email" name="email" placeholder="Enter Your Email" required>
+        
+        <input type="password" name="password" id="pass" placeholder="Password (Min 6 chars)" required>
+        
+        <input type="number" name="age" id="age" placeholder="Your Age (Must be > 18)" required>
+
+        <button type="submit">Register User</button>
+    </form>
+
+    <p id="validation-message" style="color: red; margin-top: 10px;"></p>
+
+    <script>
+        function validateForm() {
+            // --- Client-Side   ---
+            const password = document.getElementById("pass").value;
+            const age = parseInt(document.getElementById("age").value);
+            const messageElement = document.getElementById("validation-message");
+            
+            messageElement.innerText = '';
+
+          
+            if (password.length < 6) {
+                messageElement.innerText = "CLIENT ERROR: Password must be at least 6 characters long.";
+                return false; // Prevent form submission
+            }
+
+          
+            if (age < 18) {
+                messageElement.innerText = "CLIENT ERROR: You must be 18 or older to register.";
+                return false; // Prevent form submission
+            }
+
+           
+            return true; 
+        }
+    </script>
+</body>
+</html>

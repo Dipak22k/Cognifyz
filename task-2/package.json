@@ -1,0 +1,13 @@
+{
+  "name": "validation-in-memory",
+  "version": "1.0.0",
+  "description": "Node.js application with in-memory validation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ejs": "^3.1.9"
+  }
+}
